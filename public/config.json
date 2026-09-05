@@ -1,0 +1,7 @@
+{
+  "_comment": "Dev defaults, served by Vite. In the built image this file is OVERWRITTEN at container startup from environment variables - see docker/entrypoint.sh. That is what lets one image run in every environment.",
+  "keycloakUrl": "",
+  "keycloakRealm": "friends",
+  "clientId": "friends-frontend",
+  "apiBase": "/api"
+}
